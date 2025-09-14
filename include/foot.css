@@ -1,0 +1,122 @@
+
+@import 'https://fonts.googleapis.com/css?family=Kanit|Prompt';
+body {
+  margin: 0;
+  font-family: 'Kanit',sans-serif;
+}
+
+
+.row {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.rowe {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.col-s-1 {
+    flex: 0 0 8.33%;
+    padding: 15px;
+}
+
+.col-s-4 {
+    flex: 0 0 33.33%;
+    padding: 15px;
+}
+
+.col-s-9, .col-10 {
+    flex: 0 0 83.33%;
+    padding: 15px;
+}
+
+.col-s-12, .col-12 {
+    flex: 0 0 100%;
+    padding: 15px;
+}
+
+@media only screen and (max-width: 600px) {
+    .col-s-1, .col-s-4, .col-s-9, .col-10 {
+        flex: 0 0 100%;
+    }
+}
+
+
+
+
+.footerh {
+    background-color: #e74c3c;
+    color: #ffffff;
+    text-align: center;
+    flex: 0 0 33.33%;
+    padding: 15px;
+    
+}
+
+.footer {
+    background-color: #303030;
+    color: #ffffff;
+    text-align: left;
+    flex: 0 0 33.33%;
+    padding: 15px;
+    
+}
+
+.footer a {
+    color: #c1c1c1;
+    margin: 0 10px;
+    display: inline-block
+    ;
+}
+
+.footer a img {
+    width: 40px;
+    height: auto;
+    
+}
+
+.credit {
+    text-align: center;
+    color: #ffffff;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.creditc {
+    text-align: center;
+    color: #e1e1e1;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.creditce {
+    text-align: center;
+    color: #e1e1e1;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+
+.responsive-img {
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+}
+
+
+
+
+
+
+
+
+
+
+
